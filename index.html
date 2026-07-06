@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+<title>Infographic Luật Xây dựng 135/2025/QH15</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Times New Roman',Times,serif; background:#f4f6f2; width:100%; min-width:960px; overflow-x:auto; }
+.page { width:1260px; margin:0 auto; background:#fff; display:grid; grid-template-rows:auto auto auto 30px; box-shadow:0 2px 20px rgba(0,0,0,0.1); }
+
+/* HEADER */
+.header {
+  background:linear-gradient(135deg,#2a5a10 0%,#3a7a20 45%,#4a6a40 80%,#2a5a30 100%);
+  display:flex; align-items:stretch; padding:0; border-bottom:4px solid #e8a020;
+  min-height:72px;
+}
+.hdr-left { display:flex; align-items:center; padding:10px 14px; gap:12px; flex:1; }
+.hdr-emblem { width:48px;height:48px;border-radius:12px;background:rgba(255,255,255,0.2);border:2px solid rgba(255,255,255,0.5);display:flex;align-items:center;justify-content:center;font-size:26px;flex-shrink:0; }
+.hdr-text { flex:1; }
+.hdr-badge { font-size:9px;font-weight:700;color:#c8f0a0;letter-spacing:0.8px;text-transform:uppercase;margin-bottom:2px; }
+.hdr-title { font-size:15px;font-weight:700;color:#fff;line-height:1.2; }
+.hdr-sub   { font-size:9px;color:#c0e0a0;font-style:italic;margin-top:2px; }
+.hdr-right { display:flex; flex-direction:column; gap:4px; align-items:flex-end; justify-content:center; padding:8px 14px; background:rgba(0,0,0,0.15); flex-shrink:0; }
+.hdr-pill  { background:rgba(232,160,32,0.25);border:1px solid rgba(232,160,32,0.6);color:#fff7cc;font-size:10px;font-weight:700;padding:3px 10px;border-radius:3px;white-space:nowrap; }
+
+/* CHAPTER NAV BAR */
+.chapnav { display:flex; background:#2a5a10; border-bottom:2px solid #e8a020; }
+.cn { flex:1; padding:5px 6px; text-align:center; font-size:8.5px; font-weight:700; color:rgba(255,255,255,0.7); border-right:1px solid rgba(255,255,255,0.1); cursor:default; line-height:1.3; }
+.cn:last-child { border-right:none; }
+.cn span { display:block; font-size:7.5px; font-weight:400; color:rgba(255,255,255,0.5); margin-top:1px; }
+
+/* BODY */
+.body { display:grid; grid-template-columns:285px 280px 1fr 225px; align-items:start; }
+.col { padding:11px; border-right:1px solid #dde8d8; display:flex; flex-direction:column; gap:7px; }
+.col:last-child { border-right:none; }
+
+/* SECTION HEADERS */
+.sh { display:flex;align-items:center;gap:7px;padding:6px 10px;border-radius:6px; }
+.sh.grn  { background:linear-gradient(135deg,#2a6010,#3a7a20); }
+.sh.olv  { background:linear-gradient(135deg,#4a5a10,#5a7020); }
+.sh.teal { background:linear-gradient(135deg,#0a5a4a,#0a7060); }
+.sh.blue { background:linear-gradient(135deg,#1a4a70,#2a5a88); }
+.sh.org  { background:linear-gradient(135deg,#7a4a00,#9a6010); }
+.sh.brn  { background:linear-gradient(135deg,#5a3000,#7a4810); }
+.sh.pur  { background:linear-gradient(135deg,#4a1a70,#5a2888); }
+.sh.red  { background:linear-gradient(135deg,#7a1010,#9a2020); }
+.sh.gray { background:linear-gradient(135deg,#3a4a3a,#4a5a4a); }
+.sh-icon { font-size:14px; }
+.sh-text { font-size:10px;font-weight:700;color:#fff;line-height:1.2;flex:1; }
+.sh-art  { font-size:8.5px;color:rgba(255,255,255,0.6);font-style:italic;white-space:nowrap; }
+
+/* TABLES */
+.gt { width:100%;border-collapse:collapse;font-size:8.5px; }
+.gt th { padding:4px 5px;font-size:8px;font-weight:700;color:#fff;text-align:center; }
+.gt td { border:1px solid #ccd8c0;padding:3px 5px;vertical-align:middle;line-height:1.35;color:#1a2810; }
+.gt tr:nth-child(even) td { background:#f2f8ee; }
+.gt td:first-child { font-weight:700;color:#2a6010; }
+.gt.grn th  { background:#2a6010; } .gt.olv th  { background:#4a5a10; }
+.gt.teal th { background:#0a5a4a; } .gt.blue th { background:#1a4a70; }
+.gt.org th  { background:#7a4a00; } .gt.brn th  { background:#5a3000; }
+.gt.pur th  { background:#4a1a70; } .gt.red th  { background:#7a1010; }
+.gt.gray th { background:#3a4a3a; }
+
+/* LIST */
+.rl { display:flex;flex-direction:column;gap:3px; }
+.ri { display:flex;gap:6px;align-items:flex-start;padding:5px 8px;border-radius:5px;background:#f2f8ee;border-left:3px solid #3a7a20; }
+.ri.b  { border-left-color:#1a4a70;background:#eef3f8; }
+.ri.t  { border-left-color:#0a5a4a;background:#eef8f4; }
+.ri.o  { border-left-color:#7a4a00;background:#fdf5e8; }
+.ri.r  { border-left-color:#7a1010;background:#fdf2f0; }
+.ri.pur{ border-left-color:#4a1a70;background:#f5eef8; }
+.ri-icon { font-size:12px;flex-shrink:0;margin-top:1px; }
+.ri-text { font-size:8.5px;color:#1a2810;line-height:1.45; }
+.ri-text strong { color:#2a6010; }
+
+/* NOTE */
+.note   { background:#fffbe8;border:1px solid #d8c040;border-radius:4px;padding:5px 8px;font-size:8.5px;color:#3a2800;line-height:1.5; }
+.note-g { background:#eef8ee;border:1px solid #80c870;border-radius:4px;padding:5px 8px;font-size:8.5px;color:#1a2810;line-height:1.5; }
+.note-b { background:#eef3f8;border:1px solid #90b0c8;border-radius:4px;padding:5px 8px;font-size:8.5px;color:#1a2838;line-height:1.5; }
+.note-r { background:#fdf2f0;border:1px solid #d0a090;border-radius:4px;padding:5px 8px;font-size:8.5px;color:#3a1010;line-height:1.5; }
+
+/* STAT */
+.stat-row { display:flex;gap:4px; }
+.sb { flex:1;border-radius:6px;padding:7px 5px;text-align:center; }
+.sb.grn  { background:#eef8e8;border:1px solid #80c860; }
+.sb.olv  { background:#f5f8e8;border:1px solid #a0b860; }
+.sb.teal { background:#edf8f4;border:1px solid #70c8a0; }
+.sb.blue { background:#eef3f8;border:1px solid #90b0c8; }
+.sb.org  { background:#fdf5e8;border:1px solid #c8a060; }
+.sb.brn  { background:#fdf0e8;border:1px solid #c09060; }
+.sb.pur  { background:#f5eef8;border:1px solid #b090c8; }
+.sb.red  { background:#fdf2f0;border:1px solid #c09090; }
+.sb-num  { font-size:20px;font-weight:700;line-height:1; }
+.sb-unit { font-size:8px;font-style:italic;color:#506050; }
+.sb-desc { font-size:8px;color:#304030;margin-top:2px;line-height:1.3; }
+.sb.grn .sb-num  { color:#2a6010; } .sb.olv .sb-num  { color:#4a5a10; }
+.sb.teal .sb-num { color:#0a5a4a; } .sb.blue .sb-num { color:#1a4a70; }
+.sb.org .sb-num  { color:#7a4a00; } .sb.brn .sb-num  { color:#5a3000; }
+.sb.pur .sb-num  { color:#4a1a70; } .sb.red .sb-num  { color:#7a1010; }
+
+/* GRID */
+.pg { display:grid;grid-template-columns:1fr 1fr;gap:4px; }
+.pi { display:flex;gap:5px;align-items:flex-start;background:#f2f8ee;border:1px solid #c0d8b0;border-radius:5px;padding:5px 7px; }
+.pi-num { width:18px;height:18px;background:#2a6010;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:9px;font-weight:700;flex-shrink:0;margin-top:1px; }
+.pi-text { font-size:9px;color:#1a2810;line-height:1.3; }
+
+/* PCT */
+.pct { font-size:8px;font-weight:700;color:#2a6010;padding:2px 8px;background:#e0f0d0;border-left:3px solid #3a7a20;border-radius:0 3px 3px 0;margin-bottom:3px; }
+
+/* FLOW */
+.flow { display:flex;align-items:stretch;gap:2px; }
+.fs { flex:1;background:#f2f8ee;border:1px solid #c0d8b0;border-radius:5px;padding:6px 5px;text-align:center; }
+.fs-num { width:17px;height:17px;background:#2a6010;color:#fff;border-radius:50%;font-size:8.5px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 4px; }
+.fs-title { font-size:8px;font-weight:700;color:#2a6010;margin-bottom:2px; }
+.fs-desc  { font-size:7.5px;color:#304030;line-height:1.3; }
+.fa { display:flex;align-items:center;color:#e8a020;font-size:13px;font-weight:700;flex-shrink:0;padding-top:3px; }
+
+/* TRANSIT */
+.tr-list { display:flex;flex-direction:column;gap:3px; }
+.tr-item { display:flex;gap:5px;align-items:flex-start;padding:5px 8px;background:#fffbe8;border-left:3px solid #d8b030;border-radius:0 4px 4px 0;font-size:8.5px;color:#302800;line-height:1.45; }
+.tr-icon { flex-shrink:0;font-size:10px; }
+
+/* AUTH BOX */
+.auth-box { background:#f2f8ee;border:1px solid #c0d8b0;border-radius:6px;padding:7px 9px; }
+.auth-row { display:flex;gap:6px;margin-bottom:5px;align-items:flex-start; }
+.auth-row:last-child { margin-bottom:0; }
+.auth-icon { font-size:15px;flex-shrink:0;margin-top:1px; }
+.auth-title { font-size:9px;font-weight:700;color:#2a6010;margin-bottom:2px; }
+.auth-desc  { font-size:8.5px;color:#1a2810;line-height:1.4; }
+
+/* TAG BADGE */
+.tag-row { display:flex;gap:3px;flex-wrap:wrap; }
+.tag { background:#e0f0d0;border:1px solid #90c070;border-radius:10px;padding:2px 8px;font-size:8px;font-weight:700;color:#2a5010;white-space:nowrap; }
+.tag.b { background:#dde8f8;border-color:#90a8d0;color:#1a3060; }
+.tag.o { background:#fdf0e0;border-color:#c8a060;color:#5a3000; }
+.tag.r { background:#fdf0f0;border-color:#c09090;color:#5a1010; }
+
+/* FOOTER */
+.footer { background:#2a5a10;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font-size:8.5px;color:rgba(255,255,255,0.5);font-style:italic; }
+.footer strong { color:#fff;font-style:normal; }
+
+/* ZOOM */
+.zoomable { cursor:zoom-in;position:relative;transition:outline 0.15s; }
+.zoomable:hover { outline:2px dashed rgba(58,122,32,0.6);outline-offset:3px; }
+.zoomable:hover::after { content:'🔍 Click để phóng to';position:absolute;top:3px;right:5px;background:rgba(30,70,10,0.9);color:#c8f0a0;font-size:9.5px;font-weight:700;font-family:'Times New Roman',serif;padding:2px 8px;border-radius:10px;pointer-events:none;white-space:nowrap;z-index:10; }
+#zx-backdrop { display:none;position:fixed;inset:0;background:rgba(0,0,0,0.55);z-index:9990;backdrop-filter:blur(3px); }
+#zx-modal { position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:9995;background:#fff;border:1px solid #c0d8b0;border-radius:14px;box-shadow:0 8px 48px rgba(0,0,0,0.2);width:auto;max-width:min(96vw,1100px);max-height:90vh;box-sizing:border-box;display:none;flex-direction:column; }
+@media(max-width:768px){ #zx-modal{position:fixed!important;width:96vw!important;max-width:96vw!important;max-height:88vh!important;border-radius:12px!important;top:50%!important;left:50%!important;bottom:auto!important;transform:translate(-50%,-50%)!important;} }
+#zx-titlebar { display:flex;align-items:center;justify-content:space-between;padding:12px 16px 10px;border-bottom:2px solid #d8e8c8;flex-shrink:0; }
+#zx-title { font-family:'Times New Roman',serif;font-size:14px;font-weight:700;color:#2a6010;flex:1;margin-right:12px; }
+#zx-close { cursor:pointer;width:28px;height:28px;border-radius:50%;background:#e8f5d8;border:1px solid #90c870;color:#2a6010;font-size:14px;line-height:28px;text-align:center;flex-shrink:0; }
+#zx-scroll { overflow:auto;-webkit-overflow-scrolling:touch;padding:16px;flex:1;min-width:0; }
+#zx-inner { display:inline-block;min-width:100%;box-sizing:border-box;font-family:'Times New Roman',serif;color:#1a2810; }
+@media(max-width:768px){ #zx-inner{min-width:unset;width:100%;display:block;} }
+#zx-inner table { width:100%;min-width:max-content;border-collapse:collapse;font-size:13px; }
+#zx-inner table th { padding:8px 10px;font-size:12px;font-weight:700;color:#fff;text-align:center; }
+#zx-inner table td { border:1px solid #ccd8c0;padding:7px 10px;vertical-align:middle;line-height:1.5;font-size:12.5px;color:#1a2810; }
+#zx-inner table tr:nth-child(even) td { background:#f2f8ee; }
+#zx-inner table td:first-child { font-weight:700;color:#2a6010; }
+#zx-inner .gt.grn th { background:#2a6010; } #zx-inner .gt.olv th { background:#4a5a10; }
+#zx-inner .gt.teal th{ background:#0a5a4a; } #zx-inner .gt.blue th{ background:#1a4a70; }
+#zx-inner .gt.org th { background:#7a4a00; } #zx-inner .gt.brn th { background:#5a3000; }
+#zx-inner .gt.pur th { background:#4a1a70; } #zx-inner .gt.red th { background:#7a1010; }
+#zx-inner .rl { display:flex;flex-direction:column;gap:6px; }
+#zx-inner .ri { display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border-radius:5px;background:#f2f8ee;border-left:3px solid #3a7a20; }
+#zx-inner .ri.b  { border-left-color:#1a4a70;background:#eef3f8; }
+#zx-inner .ri.t  { border-left-color:#0a5a4a;background:#eef8f4; }
+#zx-inner .ri.o  { border-left-color:#7a4a00;background:#fdf5e8; }
+#zx-inner .ri.r  { border-left-color:#7a1010;background:#fdf2f0; }
+#zx-inner .ri-icon { font-size:14px;flex-shrink:0; }
+#zx-inner .ri-text { font-size:13px;line-height:1.55;color:#1a2810; }
+#zx-inner .ri-text strong { color:#2a6010; }
+#zx-inner .note  { background:#fffbe8;border:1px solid #d8c040;border-radius:4px;padding:8px 10px;font-size:12px;color:#3a2800;line-height:1.5; }
+#zx-inner .note-g{ background:#eef8ee;border:1px solid #80c870;border-radius:4px;padding:8px 10px;font-size:12px;color:#1a2810;line-height:1.5; }
+#zx-inner .note-r{ background:#fdf2f0;border:1px solid #d0a090;border-radius:4px;padding:8px 10px;font-size:12px;color:#3a1010;line-height:1.5; }
+#zx-inner .stat-row { display:flex;gap:10px; }
+#zx-inner .sb { flex:1;border-radius:7px;padding:12px 10px;text-align:center; }
+#zx-inner .sb-num { font-size:30px;font-weight:700;line-height:1; }
+#zx-inner .sb-unit { font-size:11px;font-style:italic;color:#506050; }
+#zx-inner .sb-desc { font-size:11.5px;color:#304030;margin-top:4px;line-height:1.35; }
+#zx-inner .sb.grn { background:#eef8e8;border:1px solid #80c860; } #zx-inner .sb.grn .sb-num { color:#2a6010; }
+#zx-inner .sb.blue{ background:#eef3f8;border:1px solid #90b0c8; } #zx-inner .sb.blue .sb-num{ color:#1a4a70; }
+#zx-inner .sb.org { background:#fdf5e8;border:1px solid #c8a060; } #zx-inner .sb.org .sb-num { color:#7a4a00; }
+#zx-inner .sb.teal{ background:#edf8f4;border:1px solid #70c8a0; } #zx-inner .sb.teal .sb-num{ color:#0a5a4a; }
+#zx-inner .sb.red { background:#fdf2f0;border:1px solid #c09090; } #zx-inner .sb.red .sb-num { color:#7a1010; }
+#zx-inner .sb.pur { background:#f5eef8;border:1px solid #b090c8; } #zx-inner .sb.pur .sb-num { color:#4a1a70; }
+#zx-inner .pg { display:grid;grid-template-columns:1fr 1fr;gap:8px; }
+#zx-inner .pi { display:flex;gap:8px;align-items:flex-start;background:#f2f8ee;border:1px solid #c0d8b0;border-radius:5px;padding:8px 10px; }
+#zx-inner .pi-num { width:22px;height:22px;background:#2a6010;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:700;flex-shrink:0; }
+#zx-inner .pi-text { font-size:13px;line-height:1.4;color:#1a2810; }
+#zx-inner .auth-box { background:#f2f8ee;border:1px solid #c0d8b0;border-radius:6px;padding:10px 12px; }
+#zx-inner .auth-row { display:flex;gap:10px;margin-bottom:8px;align-items:flex-start; }
+#zx-inner .auth-row:last-child { margin-bottom:0; }
+#zx-inner .auth-icon { font-size:20px;flex-shrink:0; }
+#zx-inner .auth-title { font-size:13px;font-weight:700;color:#2a6010;margin-bottom:3px; }
+#zx-inner .auth-desc  { font-size:12px;color:#1a2810;line-height:1.5; }
+#zx-inner .flow { display:flex;align-items:stretch;gap:4px; }
+#zx-inner .fs { flex:1;background:#f2f8ee;border:1px solid #c0d8b0;border-radius:6px;padding:10px 8px;text-align:center; }
+#zx-inner .fs-num { width:22px;height:22px;background:#2a6010;color:#fff;border-radius:50%;font-size:11px;font-weight:700;display:flex;align-items:center;justify-content:center;margin:0 auto 5px; }
+#zx-inner .fs-title { font-size:11px;font-weight:700;color:#2a6010;margin-bottom:3px; }
+#zx-inner .fs-desc  { font-size:10.5px;color:#304030;line-height:1.4; }
+#zx-inner .fa { display:flex;align-items:center;color:#e8a020;font-size:16px;font-weight:700;flex-shrink:0; }
+#zx-inner .tr-list { display:flex;flex-direction:column;gap:5px; }
+#zx-inner .tr-item { display:flex;gap:7px;align-items:flex-start;padding:7px 10px;background:#fffbe8;border-left:3px solid #d8b030;border-radius:0 5px 5px 0;font-size:12px;color:#302800;line-height:1.5; }
+#zx-inner .tr-icon { font-size:13px;flex-shrink:0; }
+#zx-inner .pct { font-size:11px;font-weight:700;color:#2a6010;padding:3px 8px;background:#e0f0d0;border-left:3px solid #3a7a20;border-radius:0 3px 3px 0;margin-bottom:5px; }
+#zx-inner .tag-row { display:flex;gap:5px;flex-wrap:wrap; }
+#zx-inner .tag { background:#e0f0d0;border:1px solid #90c070;border-radius:12px;padding:3px 10px;font-size:12px;font-weight:700;color:#2a5010; }
+#zx-inner .tag.b { background:#dde8f8;border-color:#90a8d0;color:#1a3060; }
+#zx-inner .tag.o { background:#fdf0e0;border-color:#c8a060;color:#5a3000; }
+#zx-inner .tag.r { background:#fdf0f0;border-color:#c09090;color:#5a1010; }
+#zx-zoombar { display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 16px;border-top:1px solid #d8e8c8;flex-shrink:0;background:#f5f9f2; }
+.zxb { cursor:pointer;padding:4px 14px;border-radius:16px;border:1px solid #90c870;background:#e8f5d8;font-family:'Times New Roman',serif;font-size:13px;color:#2a6010;font-weight:700;transition:background 0.15s; }
+.zxb:hover { background:#c8e8a8; }
+#zx-scale { font-family:'Times New Roman',serif;font-size:12px;color:#508040;min-width:44px;text-align:center; }
+#zx-hint { position:fixed;bottom:14px;left:50%;transform:translateX(-50%);background:rgba(30,70,10,0.9);color:#c8f0a0;font-family:'Times New Roman',serif;font-size:12px;padding:6px 18px;border-radius:20px;z-index:9989;pointer-events:none;transition:opacity 0.5s;white-space:nowrap;box-shadow:0 2px 12px rgba(0,0,0,0.2); }
+#zx-hint.hidden { opacity:0; }
+</style>
+</head>
+<body>
+<div class="page">
+
+<!-- HEADER -->
+<div class="header">
+  <div class="hdr-left">
+    <div class="hdr-emblem">🏗️</div>
+    <div class="hdr-text">
+      <div class="hdr-badge">Quốc hội nước CHXHCN Việt Nam · Luật số 135/2025/QH15 · Ban hành 10/12/2025</div>
+      <div class="hdr-title">LUẬT XÂY DỰNG SỐ 135/2025/QH15 — QUY ĐỊNH VỀ HOẠT ĐỘNG XÂY DỰNG, QUYỀN, NGHĨA VỤ, TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN VÀ QUẢN LÝ NHÀ NƯỚC VỀ XÂY DỰNG</div>
+      <div class="hdr-sub">Hiệu lực từ 01/7/2026 (Điều 94) · Riêng k2,k3 Điều 43, Điều 71, k3-5 Điều 95 có hiệu lực từ 01/01/2026 · Thay thế Luật Xây dựng 50/2014/QH13 và toàn bộ các lần sửa đổi</div>
+    </div>
+  </div>
+  <div class="hdr-right">
+    <div class="hdr-pill">📋 8 Chương · 95 Điều</div>
+    <div class="hdr-pill">📎 Căn cứ: HP 2025 (NQ 203/2025/QH15)</div>
+  </div>
+</div>
+
+<!-- CHAPTER NAV BAR -->
+<div class="chapnav">
+  <div class="cn">🏛️ Chương I<span>Quy định chung · Đ1–15</span></div>
+  <div class="cn">📐 Chương II<span>Quản lý dự án ĐT XD · Đ16–42</span></div>
+  <div class="cn">📋 Chương III<span>Giấy phép & Trật tự · Đ43–47</span></div>
+  <div class="cn">🏗️ Chương IV<span>Xây dựng công trình · Đ48–72</span></div>
+  <div class="cn">💰 Chương V<span>Chi phí & Hợp đồng · Đ73–87</span></div>
+  <div class="cn">🎓 Chương VI<span>Năng lực hoạt động · Đ88–90</span></div>
+  <div class="cn">⚖️ Chương VII<span>QLNN về xây dựng · Đ91–92</span></div>
+  <div class="cn">📅 Chương VIII<span>Điều khoản thi hành · Đ93–95</span></div>
+</div>
+
+<div class="body">
+
+<!-- ══ CỘT 1: CHƯƠNG I — QUY ĐỊNH CHUNG ══ -->
+<div class="col">
+
+  <div class="sh grn"><span class="sh-icon">📜</span><span class="sh-text">CHƯƠNG I — QUY ĐỊNH CHUNG</span><span class="sh-art">Điều 1–15</span></div>
+
+  <div class="pct">📋 Phạm vi, Đối tượng (Điều 1–2)</div>
+  <div class="rl">
+    <div class="ri"><span class="ri-icon">🎯</span><div class="ri-text">Quy định về <strong>hoạt động xây dựng</strong>; quyền, nghĩa vụ, trách nhiệm của cơ quan, tổ chức, cá nhân trong hoạt động xây dựng và <strong>quản lý nhà nước về xây dựng</strong>.</div></div>
+    <div class="ri"><span class="ri-icon">👥</span><div class="ri-text">Áp dụng với cơ quan, tổ chức, cá nhân trong nước; tổ chức, cá nhân nước ngoài có <strong>hoạt động xây dựng trên lãnh thổ Việt Nam</strong>.</div></div>
+  </div>
+
+  <div class="pct">📖 30 Khái niệm cốt lõi (Điều 3)</div>
+  <table class="gt grn">
+    <thead><tr><th>Thuật ngữ</th><th>Định nghĩa ngắn</th></tr></thead>
+    <tbody>
+      <tr><td>🏗️ Hoạt động xây dựng</td><td>Gồm lập dự án, khảo sát, thiết kế, cấp phép, thi công, giám sát, QLDA, chi phí, hợp đồng, nghiệm thu, bàn giao, quyết toán, bảo hành, bảo trì và các hoạt động liên quan</td></tr>
+      <tr><td>🏢 Công trình XD</td><td>Sản phẩm theo thiết kế, được liên kết định vị với đất, có thể gồm phần dưới/trên mặt đất và mặt nước</td></tr>
+      <tr><td>📐 Thiết kế sơ bộ</td><td>Thể hiện ý tưởng thiết kế xây dựng, dây chuyền công nghệ, thiết bị</td></tr>
+      <tr><td>📐 Thiết kế cơ sở</td><td>Thể hiện thông số KT chủ yếu, phù hợp quy chuẩn, tiêu chuẩn áp dụng</td></tr>
+      <tr><td>📐 Thiết kế FEED</td><td>Cụ thể hóa phương án công nghệ, thông số KT thiết bị; thể hiện giải pháp KT và vật liệu chủ yếu</td></tr>
+      <tr><td>📐 Thiết kế kỹ thuật</td><td>Thể hiện đầy đủ giải pháp, thông số KT, vật liệu sử dụng</td></tr>
+      <tr><td>📐 Thiết kế BVTC</td><td>Đầy đủ thông số KT, vật liệu, chi tiết cấu tạo — đủ để thi công</td></tr>
+      <tr><td>🔍 Thẩm tra</td><td>Tổ chức, cá nhân kiểm tra, đánh giá, kết luận nội dung chuyên môn theo yêu cầu chủ đầu tư/CQCM</td></tr>
+      <tr><td>🔍 Thẩm định</td><td>Cơ quan thẩm quyền kiểm tra, đánh giá để phê duyệt đầu tư, phê duyệt thiết kế XD</td></tr>
+      <tr><td>📋 Giấy phép XD</td><td>Văn bản do CQTQ cấp cho chủ đầu tư để xây dựng mới, sửa chữa, cải tạo, di dời CT</td></tr>
+    </tbody>
+  </table>
+
+  <div class="pct">⚖️ 7 Nguyên tắc cơ bản (Điều 5)</div>
+  <div class="rl">
+    <div class="ri"><span class="ri-icon">🗺️</span><div class="ri-text">Xây dựng theo <strong>quy hoạch, thiết kế</strong>; bảo vệ cảnh quan, môi trường; phù hợp điều kiện tự nhiên-xã hội-văn hóa địa phương; kết hợp kinh tế-xã hội với QP, AN và ứng phó BĐKH.</div></div>
+    <div class="ri"><span class="ri-icon">🌿</span><div class="ri-text">Sử dụng hợp lý nguồn lực, tài nguyên; đúng mục đích, đối tượng và <strong>trình tự đầu tư xây dựng</strong>.</div></div>
+    <div class="ri"><span class="ri-icon">📏</span><div class="ri-text">Tuân thủ <strong>quy chuẩn kỹ thuật, tiêu chuẩn áp dụng</strong> trong hoạt động xây dựng.</div></div>
+    <div class="ri"><span class="ri-icon">🛡️</span><div class="ri-text">Bảo đảm <strong>an toàn, chất lượng, tính mạng, sức khỏe</strong> con người; không gây thiệt hại tài sản; tuân thủ PCCC và bảo vệ môi trường.</div></div>
+    <div class="ri"><span class="ri-icon">🔗</span><div class="ri-text">Xây dựng <strong>đồng bộ</strong> trong từng CT và với hệ thống hạ tầng kỹ thuật, hạ tầng xã hội.</div></div>
+    <div class="ri"><span class="ri-icon">🔍</span><div class="ri-text">Bảo đảm <strong>công khai, minh bạch, hiệu quả</strong>; phòng, chống tham nhũng, lãng phí, tiêu cực.</div></div>
+    <div class="ri"><span class="ri-icon">⚖️</span><div class="ri-text">Phân định rõ <strong>chức năng QLNN về XD</strong> với chức năng quản lý của người quyết định đầu tư, chủ đầu tư.</div></div>
+  </div>
+
+  <div class="pct">🚫 10 Hành vi nghiêm cấm (Điều 15)</div>
+  <div class="pg">
+    <div class="pi"><div class="pi-num">1</div><div class="pi-text">Xây dựng trong khu vực <strong>cấm xây dựng</strong></div></div>
+    <div class="pi"><div class="pi-num">2</div><div class="pi-text">XD không phù hợp <strong>quy chuẩn KT, tiêu chuẩn áp dụng</strong></div></div>
+    <div class="pi"><div class="pi-num">3</div><div class="pi-text">Khởi công khi <strong>chưa đủ điều kiện</strong> theo Luật</div></div>
+    <div class="pi"><div class="pi-num">4</div><div class="pi-text">SX, sử dụng <strong>vật liệu XD không đảm bảo chất lượng</strong></div></div>
+    <div class="pi"><div class="pi-num">5</div><div class="pi-text">Vi phạm <strong>AT lao động, PCCC, AN, TT, MT</strong></div></div>
+    <div class="pi"><div class="pi-num">6</div><div class="pi-text">Sử dụng CT sai mục đích; <strong>cơi nới, lấn chiếm</strong></div></div>
+    <div class="pi"><div class="pi-num">7</div><div class="pi-text">Đưa, nhận <strong>hối lộ</strong>; dàn xếp, thông đồng làm sai lệch kết quả</div></div>
+    <div class="pi"><div class="pi-num">8</div><div class="pi-text">Lạm dụng chức vụ; <strong>bao che, chậm xử lý</strong> vi phạm</div></div>
+    <div class="pi"><div class="pi-num">9</div><div class="pi-text">Gây <strong>cản trở</strong> hoạt động xây dựng đúng pháp luật</div></div>
+    <div class="pi"><div class="pi-num">10</div><div class="pi-text">Tự ý thay đổi <strong>thiết kế đã phê duyệt</strong> gây mất an toàn</div></div>
+  </div>
+
+  <div class="stat-row">
+    <div class="sb grn"><div class="sb-num">8</div><div class="sb-unit">chương</div><div class="sb-desc">Cấu trúc luật</div></div>
+    <div class="sb blue"><div class="sb-num">95</div><div class="sb-unit">điều</div><div class="sb-desc">Tổng điều khoản</div></div>
+    <div class="sb org"><div class="sb-num">30</div><div class="sb-unit">khái niệm</div><div class="sb-desc">Giải thích từ ngữ (Đ3)</div></div>
+    <div class="sb teal"><div class="sb-num">10</div><div class="sb-unit">hành vi</div><div class="sb-desc">Bị nghiêm cấm (Đ15)</div></div>
+  </div>
+
+</div><!-- end col 1 -->
+
+
+<!-- ══ CỘT 2: CHƯƠNG II + III ══ -->
+<div class="col">
+
+  <div class="sh olv"><span class="sh-icon">📐</span><span class="sh-text">CHƯƠNG II — QUẢN LÝ DỰ ÁN ĐẦU TƯ XÂY DỰNG</span><span class="sh-art">Điều 16–42</span></div>
+
+  <div class="pct">🔄 Trình tự 3 giai đoạn (Điều 16)</div>
+  <div class="flow">
+    <div class="fs"><div class="fs-num">1</div><div class="fs-title">Chuẩn bị dự án</div><div class="fs-desc">Lập BCNCTK · BCKT-KT · khảo sát · thiết kế · thẩm định · phê duyệt dự án</div></div>
+    <div class="fa">›</div>
+    <div class="fs"><div class="fs-num">2</div><div class="fs-title">Thực hiện dự án</div><div class="fs-desc">Cấp phép XD · khởi công · thi công · giám sát · nghiệm thu từng giai đoạn</div></div>
+    <div class="fa">›</div>
+    <div class="fs"><div class="fs-num">3</div><div class="fs-title">Kết thúc XD</div><div class="fs-desc">Nghiệm thu hoàn thành · bàn giao · quyết toán · bảo hành · đưa vào KT-SD</div></div>
+  </div>
+
+  <div class="pct">📊 4 Loại dự án theo hình thức đầu tư (Điều 17)</div>
+  <div class="rl">
+    <div class="ri"><span class="ri-icon">🏛️</span><div class="ri-text"><strong>Dự án đầu tư công</strong> — sử dụng vốn đầu tư công.</div></div>
+    <div class="ri"><span class="ri-icon">🤝</span><div class="ri-text"><strong>Dự án PPP</strong> — đối tác công tư.</div></div>
+    <div class="ri"><span class="ri-icon">💵</span><div class="ri-text"><strong>Dự án chi thường xuyên NSNN</strong> — không thuộc pháp luật về đầu tư công nhưng thực hiện theo quy định đầu tư công tại Luật này.</div></div>
+    <div class="ri"><span class="ri-icon">🏢</span><div class="ri-text"><strong>Dự án đầu tư kinh doanh</strong> — thuộc phạm vi pháp luật đầu tư và dự án đầu tư khác.</div></div>
+  </div>
+
+  <div class="pct">📐 6 Loại thiết kế XD (Điều 19)</div>
+  <div class="rl">
+    <div class="ri t"><span class="ri-icon">1️⃣</span><div class="ri-text"><strong>Thiết kế sơ bộ</strong> → <strong>Thiết kế cơ sở</strong> → <strong>Thiết kế FEED</strong> (CT có công nghệ) → <strong>Thiết kế kỹ thuật</strong> → <strong>Thiết kế bản vẽ thi công</strong> → Thiết kế khác (nếu có).</div></div>
+    <div class="ri"><span class="ri-icon">📋</span><div class="ri-text">Số bước thiết kế do <strong>người quyết định đầu tư</strong> quyết định khi lập dự án. Dự án chỉ lập BCKT-KT → áp dụng <strong>thiết kế 1 bước (BVTC)</strong>.</div></div>
+  </div>
+
+  <div class="pct">🔍 Thẩm định, Phê duyệt (Điều 26–29)</div>
+  <table class="gt olv">
+    <thead><tr><th>Nội dung</th><th>Thẩm quyền thẩm định</th><th>Phê duyệt</th></tr></thead>
+    <tbody>
+      <tr><td>BCNCTK/BCKT-KT dự án QTQ và dự án nhóm A</td><td>Cơ quan chuyên môn thuộc Bộ quản lý CT XD chuyên ngành</td><td>Người quyết định đầu tư</td></tr>
+      <tr><td>BCNCTK/BCKT-KT dự án còn lại</td><td>Cơ quan chuyên môn cấp tỉnh hoặc cơ quan trực thuộc người QĐ ĐT</td><td>Người quyết định đầu tư</td></tr>
+      <tr><td>Thiết kế XD triển khai sau phê duyệt DA</td><td>Chủ đầu tư hoặc CQCM được ủy quyền</td><td>Chủ đầu tư</td></tr>
+    </tbody>
+  </table>
+
+  <div class="pct">🏢 Hình thức tổ chức quản lý dự án (Điều 32)</div>
+  <div class="rl">
+    <div class="ri b"><span class="ri-icon">🏗️</span><div class="ri-text"><strong>Ban quản lý dự án chuyên ngành:</strong> Quản lý nhiều DA, được thành lập để quản lý DA theo chuyên ngành.</div></div>
+    <div class="ri b"><span class="ri-icon">🏛️</span><div class="ri-text"><strong>Ban quản lý dự án khu vực:</strong> Quản lý nhiều DA trong một khu vực.</div></div>
+    <div class="ri b"><span class="ri-icon">👤</span><div class="ri-text"><strong>Chủ đầu tư trực tiếp quản lý:</strong> Chủ đầu tư thực hiện chức năng QLDA bằng đơn vị chuyên môn trực thuộc.</div></div>
+    <div class="ri b"><span class="ri-icon">🤝</span><div class="ri-text"><strong>Thuê tư vấn quản lý dự án:</strong> Chủ đầu tư ký hợp đồng với tổ chức tư vấn đủ điều kiện.</div></div>
+  </div>
+
+  <div class="sh teal"><span class="sh-icon">📋</span><span class="sh-text">CHƯƠNG III — GIẤY PHÉP XD & QUẢN LÝ TRẬT TỰ XD</span><span class="sh-art">Điều 43–47</span></div>
+
+  <div class="pct">📄 3 Loại giấy phép xây dựng (Điều 43)</div>
+  <div class="rl">
+    <div class="ri t"><span class="ri-icon">🆕</span><div class="ri-text"><strong>GPXD mới · Giấy phép sửa chữa, cải tạo, di dời · Giấy phép XD có thời hạn</strong></div></div>
+  </div>
+
+  <div class="pct">🚫 Các trường hợp MIỄN giấy phép XD (Điều 43, khoản 2)</div>
+  <div class="rl">
+    <div class="ri o"><span class="ri-icon">🔐</span><div class="ri-text">CT bí mật NN; CT khẩn cấp, cấp bách; CT thuộc DA ĐT công đặc biệt; DA ĐT theo TTĐTĐB; CT XD tạm; CT QP an ninh.</div></div>
+    <div class="ri o"><span class="ri-icon">🏛️</span><div class="ri-text">CT thuộc DA ĐT công được TTg, Bộ trưởng, Chủ tịch UBND các cấp <strong>quyết định đầu tư xây dựng</strong>.</div></div>
+    <div class="ri o"><span class="ri-icon">🛣️</span><div class="ri-text">CT XD theo tuyến trên địa bàn <strong>từ 2 đơn vị hành chính cấp tỉnh</strong> trở lên; CT ngoài khu đô thị có quy hoạch được duyệt.</div></div>
+    <div class="ri o"><span class="ri-icon">✅</span><div class="ri-text">CT thuộc DA đã được CQCM về XD <strong>thẩm định BCNCTK và được phê duyệt</strong> theo quy định.</div></div>
+    <div class="ri o"><span class="ri-icon">🏠</span><div class="ri-text">CT cấp IV; <strong>Nhà ở riêng lẻ &lt; 7 tầng, tổng DT sàn &lt; 500m²</strong> và không thuộc khu đô thị, khu chức năng có quy hoạch, khu vực có quy chế QLKT.</div></div>
+    <div class="ri o"><span class="ri-icon">🔧</span><div class="ri-text">CT sửa chữa, cải tạo bên trong hoặc mặt ngoài không tiếp giáp đường đô thị; không thay đổi mục đích/công năng, không ảnh hưởng AT kết cấu.</div></div>
+  </div>
+
+</div><!-- end col 2 -->
+
+
+<!-- ══ CỘT 3: CHƯƠNG IV + V ══ -->
+<div class="col">
+
+  <div class="sh blue"><span class="sh-icon">🏗️</span><span class="sh-text">CHƯƠNG IV — XÂY DỰNG CÔNG TRÌNH</span><span class="sh-art">Điều 48–72</span></div>
+
+  <div class="pct">🚀 Điều kiện khởi công XD (Điều 48)</div>
+  <div class="rl">
+    <div class="ri b"><span class="ri-icon">✅</span><div class="ri-text"><strong>Điều kiện đầy đủ:</strong> (a) Có <strong>mặt bằng XD</strong> bàn giao; (b) Có <strong>GPXD</strong> theo Điều 43; (c) Có <strong>thiết kế BVTC</strong> phần khởi công đã phê duyệt; (d) Chủ đầu tư đã <strong>giao kết HĐ XD</strong> với nhà thầu; (đ) Đã gửi <strong>thông báo khởi công</strong> bằng văn bản/trực tuyến đến CQQL NN về XD.</div></div>
+    <div class="ri o"><span class="ri-icon">⚡</span><div class="ri-text"><strong>CT khẩn cấp, cấp bách và DA ĐT công đặc biệt:</strong> Chỉ cần điều kiện (a) — có mặt bằng XD.</div></div>
+    <div class="ri"><span class="ri-icon">🏠</span><div class="ri-text"><strong>Nhà ở riêng lẻ hộ GĐ, cá nhân:</strong> Chỉ cần điều kiện (b) — có GPXD; và xây dựng trên đất ở hợp pháp.</div></div>
+  </div>
+
+  <div class="pct">🛡️ An toàn trong thi công & Phá dỡ (Điều 51, 54)</div>
+  <div class="rl">
+    <div class="ri r"><span class="ri-icon">⛑️</span><div class="ri-text">Nhà thầu thi công chịu trách nhiệm bảo đảm <strong>AT, VSLD; AT CT, tài sản, thiết bị</strong>; bảo vệ môi trường; PCCC. Thực hiện biện pháp kỹ thuật AT riêng với hạng mục, công việc có yêu cầu nghiêm ngặt.</div></div>
+    <div class="ri r"><span class="ri-icon">🏚️</span><div class="ri-text"><strong>Phá dỡ CT</strong>: Phải lập phương án theo từng loại CT; thực hiện đúng trình tự, bảo đảm an toàn; di dời người, tài sản trong vùng nguy hiểm; CT di tích, văn hóa phải có ý kiến của CQNN về văn hóa.</div></div>
+  </div>
+
+  <div class="pct">🔍 Giám sát, Nghiệm thu, Bàn giao (Điều 56–58)</div>
+  <div class="rl">
+    <div class="ri b"><span class="ri-icon">👁️</span><div class="ri-text"><strong>Giám sát thi công:</strong> Chủ đầu tư phải tổ chức giám sát thi công; nhà thầu giám sát độc lập với nhà thầu thi công. Nội dung: khối lượng, chất lượng, tiến độ, ATLD, VSMT.</div></div>
+    <div class="ri b"><span class="ri-icon">✅</span><div class="ri-text"><strong>Nghiệm thu:</strong> Nghiệm thu công việc XD; nghiệm thu giai đoạn chuyển bước thi công; nghiệm thu hoàn thành hạng mục CT; nghiệm thu hoàn thành toàn bộ CT đưa vào KT-SD.</div></div>
+    <div class="ri b"><span class="ri-icon">🤝</span><div class="ri-text"><strong>Bàn giao CT:</strong> Hoàn thành nghiệm thu toàn bộ CT → Chủ đầu tư lập hồ sơ bàn giao và bàn giao CT cho chủ quản lý, người sử dụng. Chủ đầu tư chịu trách nhiệm về chất lượng và an toàn CT sau bàn giao trong thời gian bảo hành.</div></div>
+  </div>
+
+  <div class="pct">🛠️ Bảo hành, Bảo trì (Điều 64–65)</div>
+  <table class="gt blue">
+    <thead><tr><th>Loại công trình</th><th>Thời gian bảo hành tối thiểu</th></tr></thead>
+    <tbody>
+      <tr><td>CT XD cấp đặc biệt và cấp I (nhà ở, CTDD, CT ĐB)</td><td><strong>24 tháng</strong></td></tr>
+      <tr><td>CT XD cấp II, cấp III và nhà ở riêng lẻ</td><td><strong>12 tháng</strong></td></tr>
+      <tr><td>CT XD cấp IV và CT khác</td><td><strong>06 tháng</strong></td></tr>
+      <tr><td>Thiết bị công nghệ</td><td>Theo hợp đồng XD hoặc tài liệu của nhà sản xuất</td></tr>
+    </tbody>
+  </table>
+  <div class="note-g">🔧 <strong>Bảo trì CT XD:</strong> Chủ sở hữu hoặc người quản lý, sử dụng CT có trách nhiệm bảo trì theo quy trình bảo trì CT được lập, phê duyệt. Bảo trì gồm kiểm tra, quan trắc, kiểm định CL, bảo dưỡng và sửa chữa CT.</div>
+
+  <div class="pct">🏗️ Các dự án, công trình đặc thù (Điều 68–72)</div>
+  <div class="rl">
+    <div class="ri o"><span class="ri-icon">⭐</span><div class="ri-text"><strong>CT đặc thù (Đ68):</strong> Chủ đầu tư tự lập PA thiết kế, thuê CQ chuyên môn thẩm tra; CQTQ phê duyệt thiết kế, cấp GPXD (nếu có).</div></div>
+    <div class="ri o"><span class="ri-icon">🔐</span><div class="ri-text"><strong>CT bí mật NN (Đ69):</strong> Thực hiện theo yêu cầu QLNN đặc thù và pháp luật bảo vệ BMNN.</div></div>
+    <div class="ri o"><span class="ri-icon">⚡</span><div class="ri-text"><strong>CT khẩn cấp, cấp bách (Đ70):</strong> Chủ đầu tư tự lập, phê duyệt thiết kế, tổ chức thi công ngay để bảo đảm an toàn, kịp thời.</div></div>
+    <div class="ri o"><span class="ri-icon">🌟</span><div class="ri-text"><strong>DA ĐT công đặc biệt (Đ71):</strong> QH/CP quyết định; CMND từ 01/01/2026; quy trình đặc biệt về thẩm định, phê duyệt, cấp phép.</div></div>
+    <div class="ri o"><span class="ri-icon">🏚️</span><div class="ri-text"><strong>CT xây dựng tạm (Đ72):</strong> Xây dựng trong thời gian nhất định theo GPXD có thời hạn; phải phá dỡ khi hết thời hạn.</div></div>
+  </div>
+
+  <div class="sh org"><span class="sh-icon">💰</span><span class="sh-text">CHƯƠNG V — CHI PHÍ ĐẦU TƯ XD & HỢP ĐỒNG XD</span><span class="sh-art">Điều 73–87</span></div>
+
+  <div class="pct">💵 Quản lý chi phí ĐT XD (Điều 73–79)</div>
+  <table class="gt org">
+    <thead><tr><th>Loại chi phí</th><th>Nội dung</th></tr></thead>
+    <tbody>
+      <tr><td>Sơ bộ TMĐTXD</td><td>Toàn bộ chi phí dự tính trước của DA trên cơ sở PA thiết kế sơ bộ</td></tr>
+      <tr><td>Tổng MĐTXD</td><td>Toàn bộ chi phí dự tính để đầu tư XD CT; xác định tương ứng thiết kế cơ sở trong BC NCTK</td></tr>
+      <tr><td>Dự toán XD</td><td>Chi phí cần thiết để XD CT; xác định từ thiết kế kỹ thuật hoặc BVTC</td></tr>
+      <tr><td>Định mức XD</td><td>Do Bộ XD và Bộ QLCTTCN ban hành làm cơ sở xác định chi phí</td></tr>
+      <tr><td>Giá XD</td><td>Đơn giá XD, suất vốn đầu tư XD, chỉ số giá XD</td></tr>
+    </tbody>
+  </table>
+
+  <div class="pct">📝 Hợp đồng xây dựng (Điều 80–87)</div>
+  <div class="rl">
+    <div class="ri o"><span class="ri-icon">📋</span><div class="ri-text"><strong>Phân loại:</strong> HĐ tư vấn XD · HĐ thi công XD · HĐ cung cấp thiết bị · HĐ EC, EP, PC, EPC và HĐ XD khác.</div></div>
+    <div class="ri o"><span class="ri-icon">⚖️</span><div class="ri-text"><strong>Hiệu lực HĐ XD:</strong> Ký sau quyết định phê duyệt HSMT hoặc chọn nhà thầu; bên giao thầu phải có NLHT tài chính, bên nhận thầu phải đủ NLHĐ XD.</div></div>
+    <div class="ri o"><span class="ri-icon">⚠️</span><div class="ri-text"><strong>Điều chỉnh HĐ XD:</strong> Khi có sự kiện bất khả kháng (Điều 13); điều kiện địa chất bất thường; NN thay đổi pháp luật, chính sách ảnh hưởng đến giá HĐ.</div></div>
+    <div class="ri o"><span class="ri-icon">💸</span><div class="ri-text"><strong>Thưởng/phạt HĐ:</strong> Phạt vi phạm không quá <strong>12%</strong> giá trị hợp đồng bị vi phạm (theo thỏa thuận). Bồi thường thiệt hại thực tế phát sinh do vi phạm.</div></div>
+  </div>
+
+</div><!-- end col 3 -->
+
+
+<!-- ══ CỘT 4: CHƯƠNG VI VII VIII + ĐIỂM NỔI BẬT ══ -->
+<div class="col">
+
+  <div class="sh pur"><span class="sh-icon">🎓</span><span class="sh-text">CHƯƠNG VI — NĂNG LỰC HOẠT ĐỘNG XD</span><span class="sh-art">Điều 88–90</span></div>
+
+  <div class="pct">📜 Chứng chỉ hành nghề (Điều 88–89)</div>
+  <div class="rl">
+    <div class="ri pur"><span class="ri-icon">📋</span><div class="ri-text"><strong>Bắt buộc có chứng chỉ hành nghề</strong> với các chức danh: Chủ nhiệm, chủ trì lập thiết kế quy hoạch ĐT&NT; Chủ nhiệm khảo sát XD; Chủ nhiệm, chủ trì thiết kế, thẩm tra TK XD; <strong>Giám sát thi công XD</strong>; Chủ trì xác định, thẩm tra và quản lý chi phí ĐTXD.</div></div>
+    <div class="ri pur"><span class="ri-icon">🏆</span><div class="ri-text">Chứng chỉ hành nghề phân thành <strong>3 hạng: Hạng I, Hạng II, Hạng III</strong>.</div></div>
+    <div class="ri pur"><span class="ri-icon">📌</span><div class="ri-text">Cá nhân đảm nhận <strong>chỉ huy trưởng công trường, chủ trì kiểm định XD, giám đốc QLDA</strong> phải đáp ứng điều kiện năng lực, kinh nghiệm nghề nghiệp (không cần CCHNN).</div></div>
+    <div class="ri pur"><span class="ri-icon">✅</span><div class="ri-text"><strong>Điều kiện cấp CCHNN:</strong> (1) Trình độ chuyên môn phù hợp; (2) Thời gian và kinh nghiệm tham gia công việc phù hợp.</div></div>
+    <div class="ri pur"><span class="ri-icon">🌐</span><div class="ri-text"><strong>Nhà thầu nước ngoài</strong> HĐ XD tại VN phải tuân thủ PL VN và được CQQLNN về XD <strong>cấp giấy phép hoạt động</strong>.</div></div>
+  </div>
+
+  <div class="sh gray"><span class="sh-icon">⚖️</span><span class="sh-text">CHƯƠNG VII — QUẢN LÝ NHÀ NƯỚC VỀ XD</span><span class="sh-art">Điều 91–92</span></div>
+
+  <div class="pct">🏛️ Phân công trách nhiệm QLNN (Điều 92)</div>
+  <div class="auth-box">
+    <div class="auth-row"><span class="auth-icon">🏛️</span><div><div class="auth-title">Bộ Xây dựng — Cơ quan đầu mối QLNN</div><div class="auth-desc">Xây dựng chiến lược, quy hoạch XD; ban hành VB quy phạm PL; ban hành quy chuẩn KT; hướng dẫn, kiểm tra, thanh tra toàn quốc; quản lý CT XD của Bộ và DA sử dụng vốn NN thuộc thẩm quyền Bộ.</div></div></div>
+    <div class="auth-row"><span class="auth-icon">🏗️</span><div><div class="auth-title">5 Bộ quản lý CT XD chuyên ngành</div><div class="auth-desc">Bộ Công an · Bộ Công Thương · Bộ NN&MT · Bộ Quốc phòng · Bộ Xây dựng: Quản lý ĐT XD CT thuộc chuyên ngành; thực hiện thẩm định dự án, thiết kế XD theo phân công.</div></div></div>
+    <div class="auth-row"><span class="auth-icon">🌆</span><div><div class="auth-title">UBND cấp tỉnh</div><div class="auth-desc">QLNN về XD trên địa bàn; cấp GPXD; quản lý CLCT XD địa phương; phê duyệt DA, thiết kế theo thẩm quyền; xử lý vi phạm TTXD.</div></div></div>
+    <div class="auth-row"><span class="auth-icon">🏘️</span><div><div class="auth-title">UBND cấp xã</div><div class="auth-desc">Quản lý TTXD trên địa bàn; kiểm tra, phát hiện và xử lý kịp thời vi phạm về XD theo thẩm quyền.</div></div></div>
+  </div>
+
+  <div class="sh brn"><span class="sh-icon">📅</span><span class="sh-text">CHƯƠNG VIII — ĐIỀU KHOẢN THI HÀNH</span><span class="sh-art">Điều 93–95</span></div>
+
+  <div class="tr-list">
+    <div class="tr-item"><span class="tr-icon">📅</span><span>Hiệu lực chính: <strong>01/7/2026</strong>. Riêng k2,k3 Điều 43, Điều 71, khoản 3-4-5 Điều 95: hiệu lực từ <strong>01/01/2026</strong>.</span></div>
+    <div class="tr-item"><span class="tr-icon">🔄</span><span>Thay thế <strong>Luật Xây dựng 50/2014/QH13</strong> và toàn bộ các lần sửa đổi (03/2016, 35/2018, 40/2019, 62/2020, 45/2024, 47/2024, 55/2024, 61/2024, 84/2025, 93/2025, 95/2025).</span></div>
+    <div class="tr-item"><span class="tr-icon">⚙️</span><span>Chính phủ quy định chi tiết <strong>26 điều khoản</strong> cụ thể, bao gồm: cấp CT (Đ6), tiêu chuẩn (Đ7), VL XD (Đ8), trình tự ĐT XD (Đ16), khởi công (Đ48), nghiệm thu (Đ57), bàn giao (Đ58), bảo hành (Đ64), bảo trì (Đ65), chi phí ĐT XD (Đ79), HĐ XD (Đ82, 85, 87)...</span></div>
+    <div class="tr-item"><span class="tr-icon">🔀</span><span><strong>Sửa đổi nhiều luật liên quan (Điều 93):</strong> Luật ĐT công 58/2024; Luật PCCC&CNCH 55/2024; Luật Điện lực 61/2024; Luật Đường sắt 95/2025.</span></div>
+    <div class="tr-item"><span class="tr-icon">📋</span><span><strong>Chuyển tiếp (Điều 95):</strong> DA, thiết kế đã phê duyệt trước 01/7/2026 → không phải phê duyệt lại; các hoạt động tiếp theo chưa thực hiện → thực hiện theo Luật mới này.</span></div>
+  </div>
+
+  <div class="sh red"><span class="sh-icon">⭐</span><span class="sh-text">ĐIỂM MỚI NỔI BẬT SO VỚI LUẬT 50/2014</span><span class="sh-art">So sánh</span></div>
+  <div class="rl">
+    <div class="ri r"><span class="ri-icon">💻</span><div class="ri-text"><strong>CĐS & BIM:</strong> Điều 7 quy định rõ ứng dụng công nghệ thông tin, CĐS, đổi mới sáng tạo và <strong>mô hình thông tin công trình (BIM)</strong> trong hoạt động XD.</div></div>
+    <div class="ri r"><span class="ri-icon">🗄️</span><div class="ri-text"><strong>CSDL quốc gia về XD (Điều 14):</strong> Là nền tảng CĐS; tham chiếu gốc phục vụ tra cứu; kết nối đồng bộ với CSDL đất đai, quy hoạch và các CSDL khác.</div></div>
+    <div class="ri r"><span class="ri-icon">🌿</span><div class="ri-text"><strong>CT xanh, CT thông minh (Điều 11):</strong> Nhà nước khuyến khích, ưu đãi VL xanh, VL tái chế, VL thông minh; xây dựng và chứng nhận CT xanh, CT thông minh, CT tiết kiệm năng lượng.</div></div>
+    <div class="ri r"><span class="ri-icon">⚡</span><div class="ri-text"><strong>DA ĐT công đặc biệt (Điều 71 mới):</strong> Quy trình riêng, thẩm định đặc biệt; hiệu lực từ <strong>01/01/2026</strong> để triển khai ngay các dự án trọng điểm.</div></div>
+    <div class="ri r"><span class="ri-icon">🏠</span><div class="ri-text"><strong>Mở rộng miễn GPXD:</strong> Bổ sung CT cấp IV &lt;7 tầng &lt;500m² ngoài khu đô thị quy hoạch; CT sửa chữa nội bộ không ảnh hưởng AT kết cấu; CT đã thẩm định BCNCTK.</div></div>
+  </div>
+
+  <div class="stat-row">
+    <div class="sb grn"><div class="sb-num">01/7</div><div class="sb-unit">2026</div><div class="sb-desc">Hiệu lực chính</div></div>
+    <div class="sb org"><div class="sb-num">26</div><div class="sb-unit">điều</div><div class="sb-desc">CP quy định chi tiết</div></div>
+    <div class="sb pur"><div class="sb-num">3</div><div class="sb-unit">hạng</div><div class="sb-desc">Chứng chỉ hành nghề</div></div>
+    <div class="sb red"><div class="sb-num">4</div><div class="sb-unit">luật</div><div class="sb-desc">Được sửa đổi (Đ93)</div></div>
+  </div>
+
+</div><!-- end col 4 -->
+
+</div><!-- end body -->
+
+<div class="footer">
+  <span><strong>Luật Xây dựng số 135/2025/QH15 — Quốc hội ban hành 10/12/2025 · Hiệu lực 01/7/2026 · Thay thế Luật 50/2014/QH13</strong></span>
+  <span>Infographic tóm tắt — không thay thế văn bản pháp luật gốc · 8 Chương · 95 Điều</span>
+</div>
+
+</div><!-- end page -->
+
+<!-- ZOOM MODAL -->
+<div id="zx-backdrop"></div>
+<div id="zx-modal">
+  <div id="zx-titlebar"><span id="zx-title"></span><button id="zx-close">✕</button></div>
+  <div id="zx-scroll"><div id="zx-inner"></div></div>
+  <div id="zx-zoombar">
+    <button class="zxb" id="zx-minus">－ Thu nhỏ</button>
+    <span id="zx-scale">100%</span>
+    <button class="zxb" id="zx-plus">＋ Phóng to</button>
+    <button class="zxb" id="zx-reset">⟳ Reset</button>
+  </div>
+</div>
+<div id="zx-hint">🔍 Click vào bảng / khối nội dung bất kỳ để phóng to</div>
+
+<script>
+(function(){
+  var bd=document.getElementById('zx-backdrop'),modal=document.getElementById('zx-modal'),
+      tEl=document.getElementById('zx-title'),inner=document.getElementById('zx-inner'),
+      cBtn=document.getElementById('zx-close'),hint=document.getElementById('zx-hint'),
+      scEl=document.getElementById('zx-scale'),sc=1,tm=false;
+  document.querySelectorAll('.col > *').forEach(function(el){
+    if(el.classList.contains('sh')) return; el.classList.add('zoomable');
+  });
+  function positionModal(){
+    var vv=window.visualViewport,cx,cy,vw,vh;
+    if(vv){cx=vv.offsetLeft+vv.width/2;cy=vv.offsetTop+vv.height/2;vw=vv.width;vh=vv.height;}
+    else{cx=window.scrollX+window.innerWidth/2;cy=window.scrollY+window.innerHeight/2;vw=window.innerWidth;vh=window.innerHeight;}
+    modal.style.position='fixed';modal.style.left=cx+'px';modal.style.top=cy+'px';
+    modal.style.transform='translate(-50%,-50%)';
+    modal.style.maxHeight=Math.floor(vh*0.9)+'px';
+    modal.style.maxWidth=Math.min(Math.floor(vw*0.96),1100)+'px';
+  }
+  function open(el){
+    var t='',p=el.previousElementSibling;
+    while(p){if(p.classList.contains('sh')){var x=p.querySelector('.sh-text');if(x)t=x.textContent.trim();break;}p=p.previousElementSibling;}
+    tEl.textContent=t||'Chi tiết nội dung';inner.innerHTML='';
+    var c=el.cloneNode(true);c.classList.remove('zoomable');
+    c.querySelectorAll('.zoomable').forEach(function(x){x.classList.remove('zoomable');});
+    inner.appendChild(c);sc=1;
+    bd.style.display='block';modal.style.display='flex';
+    var sy=window.scrollY;document.body.dataset.sy=sy;
+    document.body.style.overflow='hidden';document.body.style.position='fixed';
+    document.body.style.top='-'+sy+'px';document.body.style.width='100%';
+    requestAnimationFrame(function(){
+      positionModal();
+      if(window.innerWidth>768){var vv=window.visualViewport;var vw=vv?vv.width:window.innerWidth;modal.style.width=Math.min(inner.scrollWidth+56,vw*0.96)+'px';}
+      else{modal.style.width='';}
+      applyScale();
+    });
+  }
+  function close(){
+    bd.style.display='none';modal.style.display='none';
+    var sy=parseInt(document.body.dataset.sy||'0');
+    document.body.style.overflow='';document.body.style.position='';
+    document.body.style.top='';document.body.style.width='';
+    window.scrollTo(0,sy);
+  }
+  function applyScale(){
+    scEl.textContent=Math.round(sc*100)+'%';
+    inner.style.transform='scale('+sc+')';inner.style.transformOrigin='top left';
+    if(inner.firstChild){inner.style.width=(inner.firstChild.scrollWidth*sc)+'px';inner.style.height=(inner.firstChild.scrollHeight*sc)+'px';}
+  }
+  document.getElementById('zx-plus').addEventListener('click',function(e){e.stopPropagation();sc=Math.min(4,+(sc+0.25).toFixed(2));applyScale();});
+  document.getElementById('zx-minus').addEventListener('click',function(e){e.stopPropagation();sc=Math.max(0.4,+(sc-0.25).toFixed(2));applyScale();});
+  document.getElementById('zx-reset').addEventListener('click',function(e){e.stopPropagation();sc=1;applyScale();});
+  function find(t){while(t&&t!==document.body){if(t.classList&&t.classList.contains('zoomable'))return t;t=t.parentElement;}return null;}
+  document.addEventListener('click',function(e){
+    if(modal.style.display==='flex'){if(!modal.contains(e.target))close();return;}
+    var el=find(e.target);if(el){e.preventDefault();e.stopPropagation();open(el);}
+  });
+  document.addEventListener('touchstart',function(){tm=false;},{passive:true});
+  document.addEventListener('touchmove',function(){tm=true;},{passive:true});
+  document.addEventListener('touchend',function(e){
+    if(tm)return;
+    if(modal.style.display==='flex'){if(!modal.contains(e.target))close();return;}
+    var el=find(e.target);if(el){e.preventDefault();open(el);}
+  },{passive:false});
+  cBtn.addEventListener('click',function(e){e.stopPropagation();close();});
+  cBtn.addEventListener('touchend',function(e){e.stopPropagation();close();},{passive:true});
+  bd.addEventListener('click',close);
+  bd.addEventListener('touchend',function(e){if(!tm)close();},{passive:true});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+  hint.classList.remove('hidden');setTimeout(function(){hint.classList.add('hidden');},5000);
+})();
+</script>
+</body>
+</html>
